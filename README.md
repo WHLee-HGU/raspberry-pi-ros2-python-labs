@@ -1,5 +1,7 @@
 # 라즈베리파이 Python·ROS2 교육 예제
 
+교사 연수 참가자는 [영상처리 실습과 두 줄 설치 안내](teacher-vision/)에서 시작하세요. [교사용 PPT 교재](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/materials/teacher-vision.pptx)와 [노트북용 프로젝트 ZIP](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/downloads/teacher-project.zip)을 내려받을 수 있습니다.
+
 ## 새 추가 실습: MediaPipe 전신과 YOLO 위치·LED 5개
 
 기존 교육 폴더에 손·얼굴·전신 랜드마크 예제와 YOLO → ROS2 → LED 5개 가우시안 PWM 예제를 추가합니다. 기존 다른 예제와 가상환경을 유지합니다.
