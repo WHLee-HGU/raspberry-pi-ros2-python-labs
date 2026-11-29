@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.avi binary
+*.png binary
+*.zip binary
+*.pptx binary
+*.docx binary
