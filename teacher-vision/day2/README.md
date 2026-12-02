@@ -1,8 +1,8 @@
 # 교사 연수 2일차 · 카메라 한 대로 공간과 물체 기록하기
 
-[실습 ZIP 받기](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/day2/camera-day2.zip)
+[교사용 PowerPoint 내려받기](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/day2/camera-day2.pptx) · [실습 ZIP 받기](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/day2/camera-day2.zip)
 
-노트북에서는 ZIP을 풀고 `camera-day2/viewer/index.html`을 브라우저로 여세요. ‘교실 파노라마’와 ‘상자 3D’를 번갈아 골라 마우스로 드래그하고 휠로 확대해 보세요. 예시와 뷰어는 오프라인에서도 열립니다. 인쇄하거나 함께 읽을 설명은 같은 폴더의 `수업안내.txt`에 있습니다.
+노트북에서는 ZIP을 풀고 `camera-day2/viewer/index.html`을 브라우저로 여세요. ‘교실 한 바퀴’와 ‘상자 3D’를 번갈아 골라 마우스로 드래그하고 휠로 확대해 보세요. 예시와 뷰어는 오프라인에서도 열립니다. 인쇄하거나 함께 읽을 설명은 같은 폴더의 `수업안내.txt`에 있습니다.
 
 ## 라즈베리파이에서 시작하기
 
