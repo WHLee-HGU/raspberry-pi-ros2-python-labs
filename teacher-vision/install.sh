@@ -9,8 +9,8 @@ workspace="$(mktemp -d)"
 trap 'rm -rf -- "$workspace"' EXIT
 base='https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision'
 echo '1/3 교사 연수 예제 다운로드'
-curl --fail --location --silent --show-error --retry 3 "$base/downloads/teacher-vision-26dc6c8c74daa232.zip" -o "$workspace/class.zip"
-printf '%s  %s\n' '26dc6c8c74daa232bc09aeac6eebdd5451e4d871e7655b5955328cc66546061d' "$workspace/class.zip" | sha256sum -c -
+curl --fail --location --silent --show-error --retry 3 "$base/downloads/teacher-vision-837c05bd12dbfce2.zip" -o "$workspace/class.zip"
+printf '%s  %s\n' '837c05bd12dbfce2a0db0064eb3eb67fca02272d5ef5e74814361cffa295d767' "$workspace/class.zip" | sha256sum -c -
 /usr/bin/python3 -m zipfile -e "$workspace/class.zip" "$workspace/unpacked"
 echo '2/3 OpenCV와 한글·영어 OCR 확인'
 missing=()
