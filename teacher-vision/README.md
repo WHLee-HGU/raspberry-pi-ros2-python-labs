@@ -1,5 +1,7 @@
 # 교사 연수 영상처리 실습
 
+[교사 연수 2일차 · Codex, 380° 파노라마 촬영, 책상 위 물체 3D 복원](day2/)
+
 [교사용 PowerPoint 교재 다운로드](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/materials/teacher-vision.pptx)
 
 수업용 Raspberry Pi OS Bookworm 카드를 넣은 라즈베리파이에서 실행합니다. 모니터·키보드·마우스를 연결하고 바탕화면에서 터미널을 엽니다. 글자 읽기, 장면 변화, 도형, 초록 카드 준비 신호, 경계 찾기는 카메라 없이 예시 자료로도 시험할 수 있습니다.
