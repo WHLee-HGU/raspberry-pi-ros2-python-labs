@@ -2,7 +2,7 @@
 set -euo pipefail
 case "${1:-}" in ""|--files-only) ;; *) echo "사용법: bash install.sh [--files-only]"; exit 2;; esac
 target="$HOME/camera-day2"
-digest=a8aac23224450bb3bbf69cdc0c577d9b007c6b4a97b06ad261b9382d34735926
+digest=06edffa5dfca82a932aa5b3bc934dae9374037d0a10468cd60b929293f021378
 exec 9>"$HOME/.camera-day2-install.lock"
 flock 9
 if [[ -f "$target/.bundle-sha256" && "$(cat "$target/.bundle-sha256")" == "$digest" && -f "$target/setup.sh" && -f "$target/start.sh" ]]; then

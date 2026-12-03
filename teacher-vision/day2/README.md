@@ -2,6 +2,12 @@
 
 [교사용 PowerPoint 다운로드](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/day2/camera-day2.pptx) · [실습 ZIP 다운로드](https://raw.githubusercontent.com/WHLee-HGU/raspberry-pi-ros2-python-labs/main/teacher-vision/day2/camera-day2.zip) · [복사해서 쓰는 Codex 요청문과 활동지](교사용-요청문.md)
 
+## Codex에 주소 하나로 시작 요청하기
+
+노트북의 Codex에 아래 문장을 붙여 넣고 장치 이름과 계정만 본인 것으로 바꿉니다. 이미 접속해 둔 장비라면 “지금 연결된 라즈베리파이”라고 써도 됩니다.
+
+> https://github.com/WHLee-HGU/raspberry-pi-ros2-python-labs/tree/main/teacher-vision/day2 이 주소의 실습을 내 파이 pi-class-04.local(계정 student)에 설치하거나 최신판으로 갱신해 줘. 노트북에서 SSH로 설치하고, 카메라 목록을 확인한 뒤 노트북에 파이의 VNC 바탕화면을 열어 줘. 그 바탕화면의 터미널에서 실습 메뉴를 띄워 줘. 암호는 내가 입력하고 촬영도 내가 할게.
+
 ## 수업 전 한 번 설치
 
 Raspberry Pi 5와 수업용 **Raspberry Pi OS Bookworm 64비트 Desktop**에서 사용합니다. 아래 두 줄은 **파이 바탕화면의 터미널**에 입력합니다. 노트북에서 VNC로 그 바탕화면을 열어도 됩니다.
@@ -29,9 +35,31 @@ bash ~/camera-day2/start.sh
 | 7 | 포토피니시 | Space를 누른 뒤 색연필을 중앙선 너머로 빠르게, 다시 천천히 움직입니다. 결과에서 두 띠의 폭을 비교합니다. |
 | 8 | 교실 웹 갤러리 서버 | 0은 예시만, 다른 번호는 공유할 결과 한 개입니다. 옆 조가 같은 실습망의 브라우저로 터미널에 표시된 주소를 엽니다. Ctrl+C로 종료합니다. |
 | 9 | 시간 촬영 예시 | 타임랩스와 포토피니시 합성 예시를 카메라 없이 엽니다. |
+| 10 | 내 프로젝트 발표 사이트 만들기 | 제목·기획·구현 방법·실행 결과를 입력하고 공개할 자료를 선택합니다. 발표 HTML을 저장하고 같은 Wi-Fi에 공유합니다. |
+| 11 | 저장한 발표 사이트 다시 열기 | 이전에 게시한 프로젝트 목록과 각 발표 페이지를 같은 주소에서 다시 공유합니다. |
 | 0 | 메뉴 종료 | 촬영한 결과는 보관됩니다. |
 
 개별 실행도 가능합니다. 예를 들어 `bash ~/camera-day2/start.sh gallery`는 곧바로 서버를, `bash ~/camera-day2/start.sh viewer`는 예시 뷰어를 엽니다. 각 조에서 만든 결과는 터미널이 알려주는 `보기.html` 파일 하나를 복사해 인터넷 없이 볼 수 있습니다. ZIP만 준비된 노트북에서는 압축을 풀고 `camera-day2/viewer/index.html` 또는 `camera-day2/time_examples/index.html`을 여세요.
+
+## 내 기획과 구현 결과를 웹 페이지로 발표하기
+
+1. 파이 터미널에서 `bash ~/camera-day2/start.sh project`를 실행하거나 메뉴 **10번**을 선택합니다.
+2. 제목, 교사·조 이름(선택), 기획, 구현 방법, 실제 실행 결과를 입력합니다. 일반 입력은 항목마다 한 줄입니다. 긴 기획서가 있으면 아래 Codex 요청문을 사용하세요.
+3. 방금 촬영한 작품은 목록에서 번호로 고릅니다. 여러 개면 `1,2`처럼 입력합니다. 별도 사진·PDF·영상·단일 HTML도 파이에 있는 파일 경로로 추가할 수 있습니다. 추가를 마치면 Enter를 누릅니다. 결과 첨부 없이 글만 게시할 수도 있습니다.
+4. 터미널의 **이번 발표 바로가기**를 옆 조에 전달합니다. 같은 실습 Wi-Fi에 있는 사람은 브라우저로 열 수 있습니다. 목록 주소의 예는 `http://pi-class-04.local:8001/`이며, 장치 이름이 풀리지 않으면 터미널이 표시한 숫자 주소를 사용합니다.
+5. Ctrl+C로 공유를 마칩니다. 발표 HTML과 선택한 첨부물은 `~/camera-workshop/projects`에 남습니다. 다음에 `bash ~/camera-day2/start.sh project-server` 또는 **11번**으로 다시 엽니다. 다른 컴퓨터에 오프라인 사본을 줄 때는 해당 발표의 `index.html`과 `files`가 든 폴더 전체를 복사하세요.
+
+기획서와 결과가 노트북에 이미 있을 때는 Codex에 다음처럼 요청하세요.
+
+> 지금 준 [기획서]와 [실제 결과 메모]로 파이 발표 페이지를 만들어 줘. 계획과 실제 관찰을 구분하고 기록에 없는 결과는 내게 물어봐. 파이의 ~/camera-day2/project-template.json 형식으로 JSON을 준비하고, 첨부할 [사진·PDF·단일 HTML]만 파이로 복사해 줘. project --brief로 저장하고 서버를 열어, 옆 조에 줄 주소까지 알려 줘.
+
+자동화용 예시로, 채운 JSON이 파이 홈의 `my-project.json`이면 아래 한 줄로 게시합니다. `files`에는 JSON 파일 기준의 상대 경로 또는 파이의 절대 경로를 넣습니다.
+
+```bash
+bash ~/camera-day2/start.sh project --brief ~/my-project.json
+```
+
+8번 갤러리는 **8000번 포트**에서 예시와 결과 한 개를 공유합니다. 10·11번 프로젝트 서버는 **8001번 포트**에서 기획·구현·실행 결과가 들어간 발표들을 공유합니다. 서버를 실행하는 동안 파이와 터미널을 켜 두세요.
 
 ## 3시간 운영
 
